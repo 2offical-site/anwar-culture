@@ -1,0 +1,229 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --dark: #19130f;
+  --cream: #f5efe5;
+  --gold: #c18a48;
+  --gold-light: #e3bd83;
+  --text: #261c15;
+  --muted: #786b60;
+  --white: #fffaf3;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
+}
+
+a { color: inherit; text-decoration: none; }
+
+img { display: block; max-width: 100%; }
+
+header {
+  background: var(--dark);
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  letter-spacing: 2px;
+  color: var(--gold-light);
+}
+
+.logo small {
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #d5c5b2;
+}
+
+nav { display: flex; gap: 24px; flex-wrap: wrap; }
+
+nav a {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #eee3d6;
+}
+
+nav a:hover, nav a.active { color: var(--gold-light); }
+
+.hero {
+  min-height: 620px;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(15,10,7,.88), rgba(15,10,7,.25)),
+    url('interior.jpg') center/cover no-repeat;
+}
+
+.hero-content { max-width: 680px; }
+
+.eyebrow {
+  color: var(--gold-light);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.hero h1 { font-size: clamp(48px, 7vw, 82px); margin: 20px 0; }
+
+.hero p {
+  color: #e9ded2;
+  max-width: 520px;
+  font-size: 16px;
+}
+
+.button {
+  display: inline-block;
+  background: var(--gold);
+  color: #1c140d;
+  padding: 14px 23px;
+  margin-top: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.button:hover { background: var(--gold-light); }
+
+.section { padding: 85px 8%; }
+
+.container { max-width: 1120px; margin: auto; }
+
+.section-title {
+  font-size: clamp(34px, 5vw, 52px);
+  margin: 12px 0 20px;
+}
+
+.section-intro { color: var(--muted); max-width: 650px; }
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.feature-image {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+}
+
+.dark-section {
+  background: var(--dark);
+  color: white;
+}
+
+.dark-section p { color: #c9b9a8; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.card {
+  background: var(--white);
+  padding: 28px;
+  border: 1px solid rgba(80,50,20,.12);
+}
+
+.dark-section .card {
+  background: #241b15;
+  border-color: #59432e;
+}
+
+.card h3 { font-size: 24px; margin: 0 0 12px; }
+
+.card p { color: var(--muted); font-size: 14px; }
+
+.dark-section .card p { color: #c9b9a8; }
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+}
+
+.gallery-caption {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  padding: 14px 0;
+}
+
+.page-banner {
+  background: var(--dark);
+  color: white;
+  padding: 85px 8%;
+}
+
+.page-banner h1 {
+  font-size: clamp(42px, 6vw, 68px);
+  margin: 15px 0;
+}
+
+.page-banner p { color: #d4c5b5; max-width: 650px; }
+
+.contact-box {
+  background: var(--white);
+  padding: 32px;
+  border: 1px solid rgba(80,50,20,.15);
+}
+
+.contact-box p { color: var(--muted); }
+
+footer {
+  background: #100d0a;
+  color: #d6c9b9;
+  padding: 35px 8%;
+  text-align: center;
+  font-size: 12px;
+}
+
+footer .logo { margin-bottom: 12px; }
+
+@media (max-width: 750px) {
+  header { padding: 18px 5%; }
+  nav { gap: 13px; }
+  nav a { font-size: 10px; }
+  .hero { min-height: 550px; padding: 75px 7%; }
+  .section { padding: 60px 7%; }
+  .two-column, .cards, .gallery { grid-template-columns: 1fr; }
+  .feature-image, .gallery img { height: 330px; }
+  .page-banner { padding: 65px 7%; }
+}
